@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3aba Store - Premium PC Optimizer & Tweaker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-text">3ABA<span>STORE</span></div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing Plans</a></li>
+                <li><a href="/admin">Admin Panel</a></li>
+            </ul>
+        </nav>
+        <a href="/download" class="download-btn"><i class="fa-solid fa-download"></i> Download EXE</a>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge"><i class="fa-solid fa-bolt"></i> HIGH PERFORMANCE UTILITY</span>
+            <h1>Optimize & Speed Up Your PC to the <span>Ultimate</span> Level</h1>
+            <p>Elevate your Windows performance. Eliminate latency, clean gigabytes of hidden system junk, disable background telemetry services, and unlock full CPU/GPU prioritization for gaming.</p>
+            <div class="hero-actions">
+                <a href="/download" class="download-btn"><i class="fa-solid fa-download"></i> Get Optimizer EXE</a>
+                <a href="#pricing" class="btn-secondary">View Licensing Tiers</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- Simulated application dashboard image preview using a styled card panel -->
+            <div class="feature-card" style="width: 100%; max-width: 480px; text-align: left; padding: 40px; border-color: var(--accent); background: linear-gradient(145deg, #101018, #181825); box-shadow: 0 15px 30px rgba(0, 192, 255, 0.15);">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 25px;">
+                    <div style="font-weight: 700; font-size:1.1rem; color: var(--accent);">3ABA OPTIMIZER ENGINE</div>
+                    <div style="font-size:0.8rem; background-color: rgba(0,192,255,0.15); color: var(--accent); padding:4px 10px; border-radius:12px;">ACTIVE</div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <div style="font-size:0.85rem; color: var(--text-muted); margin-bottom: 5px;">CPU GAME PRIORITY</div>
+                    <div style="height:8px; background-color:rgba(255,255,255,0.05); border-radius:4px; overflow:hidden;">
+                        <div style="width: 100%; height:100%; background: var(--grad-primary);"></div>
+                    </div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <div style="font-size:0.85rem; color: var(--text-muted); margin-bottom: 5px;">RAM DYNAMIC CLEANING</div>
+                    <div style="height:8px; background-color:rgba(255,255,255,0.05); border-radius:4px; overflow:hidden;">
+                        <div style="width: 85%; height:100%; background: var(--grad-primary);"></div>
+                    </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top: 30px; font-size: 0.9rem;">
+                    <div>License Status:</div>
+                    <div style="font-weight: 700; color: #fff;">Ultimate Edition [Lifetime]</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>Built-in Engine Highlights</h2>
+            <p>Packed with advanced algorithms to clean up, configure, tweak and accelerate Windows operations.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fa-solid fa-gamepad feature-icon"></i>
+                <h3>Gaming Optimizer</h3>
+                <p>Prioritize foreground games automatically. Adjust Win32 separation values and disable network latency throttling for minimal ping.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-trash-can feature-icon"></i>
+                <h3>Deep Junk Cleaner</h3>
+                <p>Scans and completely empties windows cache directories, prefetch logs, temporary app logs, and browser storage histories in one click.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-shield-halved feature-icon"></i>
+                <h3>Secure Authentication</h3>
+                <p>Connects directly to the website verify database. Login securely via individual key validation protocols similar to KeyAuth.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-sliders feature-icon"></i>
+                <h3>Latency Tuner</h3>
+                <p>Disable HPET, network scheduling limits, and telemetry processes. Experience zero input delay and up to +15% increase in gaming FPS.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="section-header">
+            <h2>Select Your Licensing Tier</h2>
+            <p>Select the plan that fits you best. Instantly generate license activation keys in the admin console.</p>
+        </div>
+        <div class="pricing-grid">
+            
+            <!-- 1 Month -->
+            <div class="pricing-card">
+                <div class="tier-name">1 Month Access</div>
+                <div class="price">$4.99<span>/mo</span></div>
+                <ul class="pricing-features">
+                    <li>Full System Registry Tweaks</li>
+                    <li>Standard Junk cleaner</li>
+                    <li>Automatic updates</li>
+                    <li>1 PC License Auth</li>
+                </ul>
+                <a href="#pricing" class="btn btn-outline">Purchase License</a>
+            </div>
+
+            <!-- 3 Month -->
+            <div class="pricing-card">
+                <div class="tier-name">3 Month Access</div>
+                <div class="price">$11.99<span>/3mo</span></div>
+                <ul class="pricing-features">
+                    <li>All 1 Month Features</li>
+                    <li>Advanced Gaming Tweaks</li>
+                    <li>Priority Service Splitting</li>
+                    <li>2 PC License Auth</li>
+                </ul>
+                <a href="#pricing" class="btn btn-outline">Purchase License</a>
+            </div>
+
+            <!-- Lifetime -->
+            <div class="pricing-card popular">
+                <div class="popular-badge">Best Choice</div>
+                <div class="tier-name">Lifetime Access</div>
+                <div class="price">$29.99<span>/forever</span></div>
+                <ul class="pricing-features">
+                    <li>All 3 Month Features</li>
+                    <li>Full Telemetry Disables</li>
+                    <li>Power Plan Custom Optimizer</li>
+                    <li>Unlimited PC License Auth</li>
+                    <li>Lifetime Free Upgrades</li>
+                </ul>
+                <a href="#pricing" class="btn btn-primary">Get Lifetime License</a>
+            </div>
+
+            <!-- Ultimate Edition -->
+            <div class="pricing-card">
+                <div class="tier-name" style="color: #ffc800;">Ultimate Edition</div>
+                <div class="price" style="text-shadow: 0 0 10px rgba(255,200,0,0.2);">$49.99<span>/forever</span></div>
+                <ul class="pricing-features">
+                    <li>All Lifetime features</li>
+                    <li>Spectre/Meltdown CPU Bypass</li>
+                    <li>Maximum Gaming Priorities</li>
+                    <li>Direct Developer Support</li>
+                    <li>Ultimate Brand Customization</li>
+                </ul>
+                <a href="#pricing" class="btn btn-outline" style="border-color: #ffc800; color: #ffc800;">Purchase Ultimate</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 3aba Store PC Optimizer utility suite. Created with secure key verification connections.</p>
+    </footer>
+
+</body>
+</html>

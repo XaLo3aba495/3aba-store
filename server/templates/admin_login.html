@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3aba Store - Administrator Portal Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body style="display: flex; align-items: center; justify-content: center; min-height: 100vh;">
+
+    <div class="pricing-card popular" style="width: 100%; max-width: 400px; padding: 45px 30px; text-align: left;">
+        
+        <div style="text-align: center; margin-bottom: 30px;">
+            <div class="logo-text" style="font-size: 1.8rem; margin-bottom: 5px;">3ABA<span>STORE</span></div>
+            <p style="color: var(--text-muted); font-size: 0.85rem; text-transform: uppercase; font-weight: 700; letter-spacing: 1px;">Admin Security Portal</p>
+        </div>
+
+        {% if error %}
+        <div class="alert-info" style="background-color: rgba(255, 80, 80, 0.1); border-color: rgba(255, 80, 80, 0.2); color: #ff5050; margin-bottom: 20px; font-size: 0.85rem; padding: 10px;">
+            <i class="fa-solid fa-triangle-exclamation"></i> {{ error }}
+        </div>
+        {% endif %}
+
+        <form action="/admin/login" method="POST">
+            <div class="form-group">
+                <label for="username"><i class="fa-solid fa-user"></i> Username</label>
+                <input type="text" id="username" name="username" class="form-control" placeholder="Enter admin username" required autocomplete="off">
+            </div>
+
+            <div class="form-group" style="margin-bottom: 30px;">
+                <label for="password"><i class="fa-solid fa-lock"></i> Password</label>
+                <input type="password" id="password" name="password" class="form-control" placeholder="Enter security password" required>
+            </div>
+
+            <button type="submit" class="btn-submit" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                <i class="fa-solid fa-shield-halved"></i> Authorize Entry
+            </button>
+        </form>
+
+        <div style="text-align: center; margin-top: 25px;">
+            <a href="/" style="color: var(--text-muted); font-size: 0.85rem; text-decoration: none; transition: color 0.3s;" onmouseenter="this.style.color='var(--accent)'" onmouseleave="this.style.color='var(--text-muted)'">
+                <i class="fa-solid fa-arrow-left"></i> Return to Landing Page
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
